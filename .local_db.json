@@ -1,0 +1,3554 @@
+{
+  "users": {
+    "Np5smInskoNROXiA4AhJhkvI17Q2": {
+      "history": {
+        "tt8144834": {
+          "imdbId": "tt8144834",
+          "title": "Section 375",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 8.1,
+          "year": 2019,
+          "runtime": 124,
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Crime",
+            "Thriller"
+          ],
+          "watchDate": "2023-09-25",
+          "directors": [
+            "Ajay Bahl"
+          ]
+        },
+        "tt10991188": {
+          "imdbId": "tt10991188",
+          "title": "World Famous Lover",
+          "type": "movie",
+          "userRating": 5,
+          "imdbRating": 5,
+          "year": 2020,
+          "runtime": 154,
+          "genres": [
+            "Romance",
+            "Comedy",
+            "Drama"
+          ],
+          "watchDate": "2023-09-25",
+          "directors": [
+            "Kranthi Madhav"
+          ]
+        },
+        "tt7366338": {
+          "imdbId": "tt7366338",
+          "title": "Chernobyl",
+          "type": "tv",
+          "userRating": 9,
+          "imdbRating": 9.3,
+          "year": 2019,
+          "runtime": 60,
+          "genres": [
+            "Drama",
+            "History",
+            "Thriller"
+          ],
+          "watchDate": "2023-09-22",
+          "directors": []
+        },
+        "tt1345836": {
+          "imdbId": "tt1345836",
+          "title": "The Dark Knight Rises",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 8.4,
+          "year": 2012,
+          "runtime": 164,
+          "genres": [
+            "Thriller",
+            "Crime"
+          ],
+          "watchDate": "2023-09-22",
+          "directors": [
+            "Christopher Nolan"
+          ]
+        },
+        "tt0468569": {
+          "imdbId": "tt0468569",
+          "title": "The Dark Knight",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 9.1,
+          "year": 2008,
+          "runtime": 152,
+          "genres": [
+            "Crime",
+            "Thriller"
+          ],
+          "watchDate": "2023-09-22",
+          "directors": [
+            "Christopher Nolan"
+          ]
+        },
+        "tt0372784": {
+          "imdbId": "tt0372784",
+          "title": "Batman Begins",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 8.2,
+          "year": 2005,
+          "runtime": 140,
+          "genres": [
+            "Crime"
+          ],
+          "watchDate": "2023-09-22",
+          "directors": [
+            "Christopher Nolan"
+          ]
+        },
+        "tt6826438": {
+          "imdbId": "tt6826438",
+          "title": "Parmanu: The Story of Pokhran",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7.6,
+          "year": 2018,
+          "runtime": 129,
+          "genres": [
+            "Drama",
+            "History",
+            "Thriller"
+          ],
+          "watchDate": "2023-09-22",
+          "directors": [
+            "Abhishek Sharma"
+          ]
+        },
+        "tt7286456": {
+          "imdbId": "tt7286456",
+          "title": "Joker",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 8.3,
+          "year": 2019,
+          "runtime": 122,
+          "genres": [
+            "Drama"
+          ],
+          "watchDate": "2023-09-14",
+          "directors": [
+            "Todd Phillips"
+          ]
+        },
+        "tt6201292": {
+          "imdbId": "tt6201292",
+          "title": "Bairavaa",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 5.8,
+          "year": 2017,
+          "runtime": 169,
+          "genres": [
+            "Action"
+          ],
+          "watchDate": "2023-09-12",
+          "directors": [
+            "Bharathan"
+          ]
+        },
+        "tt10234724": {
+          "imdbId": "tt10234724",
+          "title": "Moon Knight",
+          "type": "tv",
+          "userRating": 7,
+          "imdbRating": 7.3,
+          "year": 2022,
+          "runtime": 50,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "watchDate": "2023-09-09",
+          "directors": []
+        },
+        "tt2112124": {
+          "imdbId": "tt2112124",
+          "title": "Chennai Express",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.3,
+          "year": 2013,
+          "runtime": 141,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Romance"
+          ],
+          "watchDate": "2023-09-09",
+          "directors": [
+            "Rohit Shetty"
+          ]
+        },
+        "tt4559046": {
+          "imdbId": "tt4559046",
+          "title": "Housefull 3",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 5,
+          "year": 2016,
+          "runtime": 140,
+          "genres": [
+            "Comedy"
+          ],
+          "watchDate": "2023-09-08",
+          "directors": [
+            "Sajid",
+            "Farhad Samji"
+          ]
+        },
+        "tt1980986": {
+          "imdbId": "tt1980986",
+          "title": "Housefull 2",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 5.5,
+          "year": 2012,
+          "runtime": 145,
+          "genres": [
+            "Musical",
+            "Comedy",
+            "Romance",
+            "Action",
+            "Drama"
+          ],
+          "watchDate": "2023-09-08",
+          "directors": [
+            "Sajid Khan"
+          ]
+        },
+        "tt1573072": {
+          "imdbId": "tt1573072",
+          "title": "Housefull",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 5.7,
+          "year": 2010,
+          "runtime": 144,
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "watchDate": "2023-09-08",
+          "directors": [
+            "Sajid Khan"
+          ]
+        },
+        "tt0317219": {
+          "imdbId": "tt0317219",
+          "title": "Cars",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.3,
+          "year": 2006,
+          "runtime": 116,
+          "genres": [
+            "Animation",
+            "Family",
+            "Sport",
+            "Comedy",
+            "Adventure"
+          ],
+          "watchDate": "2023-09-08",
+          "directors": [
+            "John Lasseter",
+            "Joe Ranft"
+          ]
+        },
+        "tt1216475": {
+          "imdbId": "tt1216475",
+          "title": "Cars 2",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.2,
+          "year": 2011,
+          "runtime": 106,
+          "genres": [
+            "Animation",
+            "Comedy",
+            "Adventure",
+            "Family",
+            "Sport",
+            "Crime",
+            "Sci-Fi"
+          ],
+          "watchDate": "2023-09-08",
+          "directors": [
+            "John Lasseter",
+            "Bradford Lewis"
+          ]
+        },
+        "tt3606752": {
+          "imdbId": "tt3606752",
+          "title": "Cars 3",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.7,
+          "year": 2017,
+          "runtime": 102,
+          "genres": [
+            "Animation",
+            "Comedy",
+            "Family",
+            "Sport",
+            "Adventure"
+          ],
+          "watchDate": "2023-09-08",
+          "directors": [
+            "Brian Fee"
+          ]
+        },
+        "tt15354916": {
+          "imdbId": "tt15354916",
+          "title": "Jawan",
+          "type": "movie",
+          "userRating": 10,
+          "imdbRating": 6.9,
+          "year": 2023,
+          "runtime": 169,
+          "genres": [
+            "Thriller",
+            "Drama",
+            "Crime",
+            "Action"
+          ],
+          "watchDate": "2023-09-07",
+          "directors": [
+            "Atlee"
+          ]
+        },
+        "tt10648342": {
+          "imdbId": "tt10648342",
+          "title": "Thor: Love and Thunder",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.1,
+          "year": 2022,
+          "runtime": 118,
+          "genres": [
+            "Adventure",
+            "Romance",
+            "Sci-Fi",
+            "Comedy",
+            "Action"
+          ],
+          "watchDate": "2023-09-07",
+          "directors": [
+            "Taika Waititi"
+          ]
+        },
+        "tt3501632": {
+          "imdbId": "tt3501632",
+          "title": "Thor: Ragnarok",
+          "type": "movie",
+          "userRating": 10,
+          "imdbRating": 7.9,
+          "year": 2017,
+          "runtime": 130,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Adventure",
+            "Comedy",
+            "Fantasy"
+          ],
+          "watchDate": "2023-09-07",
+          "directors": [
+            "Taika Waititi"
+          ]
+        },
+        "tt1981115": {
+          "imdbId": "tt1981115",
+          "title": "Thor: The Dark World",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.7,
+          "year": 2013,
+          "runtime": 112,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Sci-Fi"
+          ],
+          "watchDate": "2023-09-07",
+          "directors": [
+            "Alan Taylor"
+          ]
+        },
+        "tt0800369": {
+          "imdbId": "tt0800369",
+          "title": "Thor",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7,
+          "year": 2011,
+          "runtime": 115,
+          "genres": [
+            "Action",
+            "Fantasy"
+          ],
+          "watchDate": "2023-09-07",
+          "directors": [
+            "Kenneth Branagh"
+          ]
+        },
+        "tt27542289": {
+          "imdbId": "tt27542289",
+          "title": "Por Thozhil",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 8,
+          "year": 2023,
+          "runtime": 147,
+          "genres": [
+            "Thriller",
+            "Action",
+            "Crime"
+          ],
+          "watchDate": "2023-09-07",
+          "directors": [
+            "Vignesh Raja"
+          ]
+        },
+        "tt15234108": {
+          "imdbId": "tt15234108",
+          "title": "Networker Baire",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.9,
+          "year": 2021,
+          "runtime": 90,
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Romance"
+          ],
+          "watchDate": "2023-09-07",
+          "directors": [
+            "Mizanur Rahman Aryan"
+          ]
+        },
+        "tt3962184": {
+          "imdbId": "tt3962184",
+          "title": "Hebbuli",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 6.7,
+          "year": 2017,
+          "runtime": 141,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Drama"
+          ],
+          "watchDate": "2023-09-04",
+          "directors": [
+            "S Krishna",
+            "Rudresh M. Gowda"
+          ]
+        },
+        "tt2258337": {
+          "imdbId": "tt2258337",
+          "title": "Eega",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.7,
+          "year": 2012,
+          "runtime": 145,
+          "genres": [
+            "Fantasy",
+            "Action",
+            "Comedy",
+            "Drama"
+          ],
+          "watchDate": "2023-09-04",
+          "directors": [
+            "S.S. Rajamouli"
+          ]
+        },
+        "tt9376612": {
+          "imdbId": "tt9376612",
+          "title": "Shang-Chi and the Legend of the Ten Rings",
+          "type": "movie",
+          "userRating": 10,
+          "imdbRating": 7.3,
+          "year": 2021,
+          "runtime": 132,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Sci-Fi"
+          ],
+          "watchDate": "2023-09-03",
+          "directors": [
+            "Destin Daniel Cretton"
+          ]
+        },
+        "tt14867276": {
+          "imdbId": "tt14867276",
+          "title": "Mohanagar",
+          "type": "tv",
+          "userRating": 10,
+          "imdbRating": 8.7,
+          "year": 2021,
+          "runtime": 25,
+          "genres": [
+            "Thriller"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": []
+        },
+        "tt15654262": {
+          "imdbId": "tt15654262",
+          "title": "Chup",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.4,
+          "year": 2022,
+          "runtime": 135,
+          "genres": [
+            "Thriller",
+            "Mystery",
+            "Drama",
+            "Horror"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "R Balki",
+            "Ashutosh Sharma"
+          ]
+        },
+        "tt18184122": {
+          "imdbId": "tt18184122",
+          "title": "Redrum",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 8.1,
+          "year": 2022,
+          "runtime": 132,
+          "genres": [
+            "Mystery",
+            "Thriller"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Vicky Zahed"
+          ]
+        },
+        "tt10872600": {
+          "imdbId": "tt10872600",
+          "title": "Spider-Man: No Way Home",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 8.1,
+          "year": 2021,
+          "runtime": 148,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi",
+            "Fantasy"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Jon Watts"
+          ]
+        },
+        "tt20850406": {
+          "imdbId": "tt20850406",
+          "title": "Sita Ramam",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 8.5,
+          "year": 2022,
+          "runtime": 163,
+          "genres": [
+            "Musical",
+            "Drama",
+            "Action",
+            "Romance",
+            "Mystery"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Hanu Raghavapudi"
+          ]
+        },
+        "tt9319668": {
+          "imdbId": "tt9319668",
+          "title": "1899",
+          "type": "tv",
+          "userRating": 10,
+          "imdbRating": 7.3,
+          "year": 2022,
+          "runtime": 60,
+          "genres": [
+            "Drama",
+            "Adventure",
+            "Thriller"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": []
+        },
+        "tt4849438": {
+          "imdbId": "tt4849438",
+          "title": "Baahubali 2: The Conclusion",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 8.2,
+          "year": 2017,
+          "runtime": 167,
+          "genres": [
+            "Action",
+            "Drama"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "S.S. Rajamouli"
+          ]
+        },
+        "tt15398776": {
+          "imdbId": "tt15398776",
+          "title": "Oppenheimer",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 8.2,
+          "year": 2023,
+          "runtime": 180,
+          "genres": [
+            "Biography",
+            "Drama",
+            "History"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Christopher Nolan"
+          ]
+        },
+        "tt11385128": {
+          "imdbId": "tt11385128",
+          "title": "V",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.8,
+          "year": 2020,
+          "runtime": 140,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Crime"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Mohana Krishna Indraganti"
+          ]
+        },
+        "tt11497402": {
+          "imdbId": "tt11497402",
+          "title": "V1 Murder Case",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 6.7,
+          "year": 2019,
+          "runtime": 112,
+          "genres": [
+            "Drama",
+            "Thriller"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Pavel Navageethan"
+          ]
+        },
+        "tt15576504": {
+          "imdbId": "tt15576504",
+          "title": "The Night Manager",
+          "type": "tv",
+          "userRating": 9,
+          "imdbRating": 7.6,
+          "year": 2023,
+          "runtime": 47,
+          "genres": [
+            "Crime",
+            "Thriller",
+            "Mystery",
+            "Action"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": []
+        },
+        "tt15509266": {
+          "imdbId": "tt15509266",
+          "title": "Spy",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 4.7,
+          "year": 2023,
+          "runtime": 135,
+          "genres": [
+            "Thriller",
+            "Action"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Garry Bh"
+          ]
+        },
+        "tt8869978": {
+          "imdbId": "tt8869978",
+          "title": "Batla House",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7.2,
+          "year": 2019,
+          "runtime": 146,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Crime",
+            "Drama",
+            "History"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Nikkhil Advani"
+          ]
+        },
+        "tt19886242": {
+          "imdbId": "tt19886242",
+          "title": "Rorschach",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 6.9,
+          "year": 2022,
+          "runtime": 150,
+          "genres": [
+            "Thriller",
+            "Action",
+            "Mystery"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Nissam Basheer"
+          ]
+        },
+        "tt13978658": {
+          "imdbId": "tt13978658",
+          "title": "Salute",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7,
+          "year": 2022,
+          "runtime": 145,
+          "genres": [
+            "Thriller",
+            "Action",
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Rosshan Andrrews"
+          ]
+        },
+        "tt9052870": {
+          "imdbId": "tt9052870",
+          "title": "Chhichhore",
+          "type": "movie",
+          "userRating": 10,
+          "imdbRating": 8.3,
+          "year": 2019,
+          "runtime": 143,
+          "genres": [
+            "Drama",
+            "Comedy",
+            "Romance"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Nitesh Tiwari"
+          ]
+        },
+        "tt11905536": {
+          "imdbId": "tt11905536",
+          "title": "Gumraah",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 6.5,
+          "year": 2023,
+          "runtime": 130,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Vardhan Ketkar"
+          ]
+        },
+        "tt10717738": {
+          "imdbId": "tt10717738",
+          "title": "Anjaam Pathiraa",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7.9,
+          "year": 2020,
+          "runtime": 144,
+          "genres": [
+            "Mystery",
+            "Thriller",
+            "Crime"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Midhun Manuel Thomas"
+          ]
+        },
+        "tt12263384": {
+          "imdbId": "tt12263384",
+          "title": "Extraction II",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 7,
+          "year": 2023,
+          "runtime": 122,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Crime"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Sam Hargrave"
+          ]
+        },
+        "tt8936646": {
+          "imdbId": "tt8936646",
+          "title": "Extraction",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.8,
+          "year": 2020,
+          "runtime": 116,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Crime"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Sam Hargrave"
+          ]
+        },
+        "tt10579952": {
+          "imdbId": "tt10579952",
+          "title": "Master",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.4,
+          "year": 2021,
+          "runtime": 179,
+          "genres": [
+            "Thriller",
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Lokesh Kanagaraj"
+          ]
+        },
+        "tt13391696": {
+          "imdbId": "tt13391696",
+          "title": "Cold Case",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 6.1,
+          "year": 2021,
+          "runtime": 139,
+          "genres": [
+            "Thriller",
+            "Horror",
+            "Mystery"
+          ],
+          "watchDate": "2023-08-31",
+          "directors": [
+            "Tanu Balak"
+          ]
+        },
+        "tt11663228": {
+          "imdbId": "tt11663228",
+          "title": "Jailer",
+          "type": "movie",
+          "userRating": 10,
+          "imdbRating": 7.2,
+          "year": 2023,
+          "runtime": 168,
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller",
+            "Comedy"
+          ],
+          "watchDate": "2023-08-16",
+          "directors": [
+            "Nelson Dilipkumar"
+          ]
+        },
+        "tt15302222": {
+          "imdbId": "tt15302222",
+          "title": "Bholaa",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 5.8,
+          "year": 2023,
+          "runtime": 144,
+          "genres": [
+            "Action",
+            "Drama",
+            "Thriller",
+            "Crime"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Ajay Devgn"
+          ]
+        },
+        "tt9900782": {
+          "imdbId": "tt9900782",
+          "title": "Kaithi",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 8.4,
+          "year": 2019,
+          "runtime": 145,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Crime"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Lokesh Kanagaraj"
+          ]
+        },
+        "tt28228231": {
+          "imdbId": "tt28228231",
+          "title": "Priyotoma",
+          "type": "movie",
+          "userRating": 5,
+          "imdbRating": 5.9,
+          "year": 2023,
+          "runtime": 155,
+          "genres": [
+            "Action",
+            "Romance",
+            "Drama"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Himel Ashraf"
+          ]
+        },
+        "tt28218009": {
+          "imdbId": "tt28218009",
+          "title": "Surongo",
+          "type": "movie",
+          "userRating": 10,
+          "imdbRating": 6.9,
+          "year": 2023,
+          "runtime": 150,
+          "genres": [
+            "Mystery",
+            "Thriller",
+            "Romance",
+            "Crime",
+            "Drama"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Raihan Rafi"
+          ]
+        },
+        "tt5534436": {
+          "imdbId": "tt5534436",
+          "title": "Dhaka Attack",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 7.5,
+          "year": 2017,
+          "runtime": 147,
+          "genres": [
+            "Action",
+            "Thriller"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Dipankar Dipon"
+          ]
+        },
+        "tt10488710": {
+          "imdbId": "tt10488710",
+          "title": "Operation Sundarbans",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 6.6,
+          "year": 2022,
+          "genres": [
+            "Action",
+            "Thriller"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Dipankar Dipon"
+          ]
+        },
+        "tt27501039": {
+          "imdbId": "tt27501039",
+          "title": "Bloody Daddy",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 6.5,
+          "year": 2023,
+          "runtime": 121,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Drama",
+            "Crime"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Ali Abbas Zafar"
+          ]
+        },
+        "tt28262289": {
+          "imdbId": "tt28262289",
+          "title": "Punorjonmo Antim Porbo",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.6,
+          "year": 2023,
+          "runtime": 141,
+          "genres": [
+            "Crime",
+            "Horror",
+            "Thriller"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Vicky Zahed"
+          ]
+        },
+        "tt15535380": {
+          "imdbId": "tt15535380",
+          "title": "Punorjonmo 2",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 8.2,
+          "year": 2021,
+          "runtime": 56,
+          "genres": [
+            "Drama",
+            "Thriller",
+            "Crime"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Vicky Zahed"
+          ]
+        },
+        "tt15361954": {
+          "imdbId": "tt15361954",
+          "title": "Punorjonmo",
+          "type": "movie",
+          "userRating": 10,
+          "imdbRating": 8.3,
+          "year": 2021,
+          "runtime": 61,
+          "genres": [
+            "Drama",
+            "Thriller",
+            "Crime"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Vicky Zahed"
+          ]
+        },
+        "tt3498820": {
+          "imdbId": "tt3498820",
+          "title": "Captain America: Civil War",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 7.8,
+          "year": 2016,
+          "runtime": 147,
+          "genres": [
+            "Action",
+            "Sci-Fi"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Anthony Russo",
+            "Joe Russo"
+          ]
+        },
+        "tt0848228": {
+          "imdbId": "tt0848228",
+          "title": "The Avengers",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 8,
+          "year": 2012,
+          "runtime": 143,
+          "genres": [
+            "Action",
+            "Sci-Fi"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Joss Whedon"
+          ]
+        },
+        "tt9362722": {
+          "imdbId": "tt9362722",
+          "title": "Spider-Man: Across the Spider-Verse",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 8.5,
+          "year": 2023,
+          "runtime": 140,
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure",
+            "Sci-Fi",
+            "Fantasy",
+            "Family"
+          ],
+          "watchDate": "2023-07-10",
+          "directors": [
+            "Joaquim Dos Santos",
+            "Kemp Powers",
+            "Justin K. Thompson"
+          ]
+        },
+        "tt7466810": {
+          "imdbId": "tt7466810",
+          "title": "777 Charlie",
+          "type": "movie",
+          "userRating": 10,
+          "imdbRating": 8.7,
+          "year": 2022,
+          "runtime": 164,
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "watchDate": "2023-05-26",
+          "directors": [
+            "Kiranraj K"
+          ]
+        },
+        "tt4633694": {
+          "imdbId": "tt4633694",
+          "title": "Spider-Man: Into the Spider-Verse",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 8.4,
+          "year": 2018,
+          "runtime": 117,
+          "genres": [
+            "Animation",
+            "Action",
+            "Sci-Fi",
+            "Adventure",
+            "Family",
+            "Fantasy"
+          ],
+          "watchDate": "2023-05-26",
+          "directors": [
+            "Bob Persichetti",
+            "Peter Ramsey",
+            "Rodney Rothman"
+          ]
+        },
+        "tt10521092": {
+          "imdbId": "tt10521092",
+          "title": "The Forgotten Battle",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.1,
+          "year": 2020,
+          "runtime": 124,
+          "genres": [
+            "Action",
+            "Adventure",
+            "War"
+          ],
+          "watchDate": "2023-05-25",
+          "directors": [
+            "Matthijs van Heijningen Jr."
+          ]
+        },
+        "tt1016150": {
+          "imdbId": "tt1016150",
+          "title": "All Quiet on the Western Front",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 7.8,
+          "year": 2022,
+          "runtime": 148,
+          "genres": [
+            "Drama",
+            "History",
+            "War"
+          ],
+          "watchDate": "2023-05-25",
+          "directors": [
+            "Edward Berger"
+          ]
+        },
+        "tt0108211": {
+          "imdbId": "tt0108211",
+          "title": "Stalingrad",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7.5,
+          "year": 1993,
+          "runtime": 134,
+          "genres": [
+            "Drama",
+            "War"
+          ],
+          "watchDate": "2023-05-25",
+          "directors": [
+            "Joseph Vilsmaier"
+          ]
+        },
+        "tt1966566": {
+          "imdbId": "tt1966566",
+          "title": "Stalingrad",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 5.7,
+          "year": 2013,
+          "runtime": 131,
+          "genres": [
+            "Action",
+            "War",
+            "Drama"
+          ],
+          "watchDate": "2023-05-25",
+          "directors": [
+            "Fedor Bondarchuk"
+          ]
+        },
+        "tt11547520": {
+          "imdbId": "tt11547520",
+          "title": "Kalashnikov",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.6,
+          "year": 2020,
+          "runtime": 110,
+          "genres": [
+            "Biography",
+            "War",
+            "Action",
+            "Drama",
+            "History"
+          ],
+          "watchDate": "2023-05-25",
+          "directors": [
+            "Konstantin Buslov"
+          ]
+        },
+        "tt5884796": {
+          "imdbId": "tt5884796",
+          "title": "Plane",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 6.5,
+          "year": 2023,
+          "runtime": 107,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Adventure",
+            "Drama"
+          ],
+          "watchDate": "2023-05-25",
+          "directors": [
+            "Jean-François Richet"
+          ]
+        },
+        "tt0120815": {
+          "imdbId": "tt0120815",
+          "title": "Saving Private Ryan",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 8.6,
+          "year": 1998,
+          "runtime": 169,
+          "genres": [
+            "Drama",
+            "War"
+          ],
+          "watchDate": "2023-05-20",
+          "directors": [
+            "Steven Spielberg"
+          ]
+        },
+        "tt5013056": {
+          "imdbId": "tt5013056",
+          "title": "Dunkirk",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.8,
+          "year": 2017,
+          "runtime": 106,
+          "genres": [
+            "War",
+            "Drama",
+            "Action",
+            "History",
+            "Thriller"
+          ],
+          "watchDate": "2023-05-20",
+          "directors": [
+            "Christopher Nolan"
+          ]
+        },
+        "tt0363163": {
+          "imdbId": "tt0363163",
+          "title": "Downfall",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 8.2,
+          "year": 2004,
+          "runtime": 156,
+          "genres": [
+            "Drama",
+            "War",
+            "Biography",
+            "History"
+          ],
+          "watchDate": "2023-05-20",
+          "directors": [
+            "Oliver Hirschbiegel"
+          ]
+        },
+        "tt22297828": {
+          "imdbId": "tt22297828",
+          "title": "Chor Nikal Ke Bhaga",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.2,
+          "year": 2023,
+          "runtime": 110,
+          "genres": [
+            "Thriller",
+            "Crime",
+            "Drama"
+          ],
+          "watchDate": "2023-05-15",
+          "directors": [
+            "Ajay Singh"
+          ]
+        },
+        "tt24268454": {
+          "imdbId": "tt24268454",
+          "title": "The Kerala Story",
+          "type": "movie",
+          "userRating": 1,
+          "imdbRating": 6.7,
+          "year": 2023,
+          "runtime": 138,
+          "genres": [
+            "Drama"
+          ],
+          "watchDate": "2023-05-13",
+          "directors": [
+            "Sudipto Sen"
+          ]
+        },
+        "tt10811166": {
+          "imdbId": "tt10811166",
+          "title": "The Kashmir Files",
+          "type": "movie",
+          "userRating": 1,
+          "imdbRating": 8.5,
+          "year": 2022,
+          "runtime": 170,
+          "genres": [
+            "Drama"
+          ],
+          "watchDate": "2023-05-13",
+          "directors": [
+            "Vivek Agnihotri"
+          ]
+        },
+        "tt19712072": {
+          "imdbId": "tt19712072",
+          "title": "Chengiz",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.6,
+          "year": 2023,
+          "runtime": 150,
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "watchDate": "2023-04-26",
+          "directors": [
+            "Rajesh Ganguly"
+          ]
+        },
+        "tt11191344": {
+          "imdbId": "tt11191344",
+          "title": "Red",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 6.4,
+          "year": 2021,
+          "runtime": 146,
+          "genres": [
+            "Thriller",
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "watchDate": "2023-03-02",
+          "directors": [
+            "Thirumala Kishore"
+          ]
+        },
+        "tt15477488": {
+          "imdbId": "tt15477488",
+          "title": "Farzi",
+          "type": "tv",
+          "userRating": 10,
+          "imdbRating": 8.3,
+          "year": 2023,
+          "runtime": 56,
+          "genres": [
+            "Crime",
+            "Thriller",
+            "Drama",
+            "Comedy"
+          ],
+          "watchDate": "2023-02-27",
+          "directors": []
+        },
+        "tt11998558": {
+          "imdbId": "tt11998558",
+          "title": "Varisu",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 5.9,
+          "year": 2023,
+          "runtime": 169,
+          "genres": [
+            "Drama",
+            "Comedy",
+            "Action"
+          ],
+          "watchDate": "2023-02-26",
+          "directors": [
+            "Vamshi Paidipally"
+          ]
+        },
+        "tt11314148": {
+          "imdbId": "tt11314148",
+          "title": "Shiddat",
+          "type": "movie",
+          "userRating": 10,
+          "imdbRating": 7.6,
+          "year": 2021,
+          "runtime": 146,
+          "genres": [
+            "Romance"
+          ],
+          "watchDate": "2023-02-16",
+          "directors": [
+            "Kunal Deshmukh"
+          ]
+        },
+        "tt0413300": {
+          "imdbId": "tt0413300",
+          "title": "Spider-Man 3",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 6.3,
+          "year": 2007,
+          "runtime": 139,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Adventure"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Sam Raimi"
+          ]
+        },
+        "tt1228705": {
+          "imdbId": "tt1228705",
+          "title": "Iron Man 2",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.9,
+          "year": 2010,
+          "runtime": 124,
+          "genres": [
+            "Action",
+            "Sci-Fi"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Jon Favreau"
+          ]
+        },
+        "tt1300854": {
+          "imdbId": "tt1300854",
+          "title": "Iron Man 3",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 7.1,
+          "year": 2013,
+          "runtime": 130,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Shane Black"
+          ]
+        },
+        "tt0145487": {
+          "imdbId": "tt0145487",
+          "title": "Spider-Man",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 7.4,
+          "year": 2002,
+          "runtime": 121,
+          "genres": [
+            "Adventure",
+            "Sci-Fi",
+            "Action"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Sam Raimi"
+          ]
+        },
+        "tt0371746": {
+          "imdbId": "tt0371746",
+          "title": "Iron Man",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 7.9,
+          "year": 2008,
+          "runtime": 126,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Adventure"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Jon Favreau"
+          ]
+        },
+        "tt6468322": {
+          "imdbId": "tt6468322",
+          "title": "Money Heist",
+          "type": "tv",
+          "userRating": 10,
+          "imdbRating": 8.2,
+          "year": 2017,
+          "runtime": 60,
+          "genres": [
+            "Thriller",
+            "Crime",
+            "Mystery",
+            "Action",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": []
+        },
+        "tt4154796": {
+          "imdbId": "tt4154796",
+          "title": "Avengers: Endgame",
+          "type": "movie",
+          "userRating": 10,
+          "imdbRating": 8.4,
+          "year": 2019,
+          "runtime": 181,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Adventure"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Anthony Russo",
+            "Joe Russo"
+          ]
+        },
+        "tt4154756": {
+          "imdbId": "tt4154756",
+          "title": "Avengers: Infinity War",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 8.4,
+          "year": 2018,
+          "runtime": 149,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Adventure"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Anthony Russo",
+            "Joe Russo"
+          ]
+        },
+        "tt1211837": {
+          "imdbId": "tt1211837",
+          "title": "Doctor Strange",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.5,
+          "year": 2016,
+          "runtime": 115,
+          "genres": [
+            "Fantasy",
+            "Adventure",
+            "Action",
+            "Sci-Fi"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Scott Derrickson"
+          ]
+        },
+        "tt9419884": {
+          "imdbId": "tt9419884",
+          "title": "Doctor Strange in the Multiverse of Madness",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.8,
+          "year": 2022,
+          "runtime": 126,
+          "genres": [
+            "Action",
+            "Fantasy",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Sam Raimi"
+          ]
+        },
+        "tt7715202": {
+          "imdbId": "tt7715202",
+          "title": "Sarkar",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.7,
+          "year": 2018,
+          "runtime": 163,
+          "genres": [
+            "Action",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "A.R. Murugadoss"
+          ]
+        },
+        "tt5080556": {
+          "imdbId": "tt5080556",
+          "title": "2.0",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 6,
+          "year": 2018,
+          "runtime": 148,
+          "genres": [
+            "Sci-Fi",
+            "Action",
+            "Thriller",
+            "Fantasy"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "S. Shankar"
+          ]
+        },
+        "tt1305797": {
+          "imdbId": "tt1305797",
+          "title": "Enthiran",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7.2,
+          "year": 2010,
+          "runtime": 174,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "S. Shankar"
+          ]
+        },
+        "tt22462104": {
+          "imdbId": "tt22462104",
+          "title": "Punorjonmo 3",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 7.7,
+          "year": 2022,
+          "runtime": 86,
+          "genres": [
+            "Thriller",
+            "Horror"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Vicky Zahed"
+          ]
+        },
+        "tt21351566": {
+          "imdbId": "tt21351566",
+          "title": "Syndicate",
+          "type": "tv",
+          "userRating": 6,
+          "imdbRating": 7,
+          "year": 2022,
+          "genres": [
+            "Crime",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": []
+        },
+        "tt21481210": {
+          "imdbId": "tt21481210",
+          "title": "Karagar",
+          "type": "tv",
+          "userRating": 10,
+          "imdbRating": 8.2,
+          "year": 2022,
+          "runtime": 26,
+          "genres": [
+            "Fantasy",
+            "Mystery",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": []
+        },
+        "tt21148238": {
+          "imdbId": "tt21148238",
+          "title": "Kaiser",
+          "type": "tv",
+          "userRating": 10,
+          "imdbRating": 8.2,
+          "year": 2022,
+          "runtime": 28,
+          "genres": [
+            "Thriller",
+            "Mystery",
+            "Crime"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": []
+        },
+        "tt13582638": {
+          "imdbId": "tt13582638",
+          "title": "Taqdeer",
+          "type": "tv",
+          "userRating": 9,
+          "imdbRating": 8.6,
+          "year": 2020,
+          "runtime": 20,
+          "genres": [
+            "Mystery",
+            "Thriller",
+            "Crime"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": []
+        },
+        "tt5165344": {
+          "imdbId": "tt5165344",
+          "title": "Rustom",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7,
+          "year": 2016,
+          "runtime": 148,
+          "genres": [
+            "Thriller",
+            "Crime",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Tinu Suresh Desai"
+          ]
+        },
+        "tt0488798": {
+          "imdbId": "tt0488798",
+          "title": "Welcome",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7.2,
+          "year": 2007,
+          "runtime": 150,
+          "genres": [
+            "Comedy",
+            "Romance",
+            "Crime",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Anees Bazmee",
+            "Mayur K. Barot"
+          ]
+        },
+        "tt0845448": {
+          "imdbId": "tt0845448",
+          "title": "Dhamaal",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.6,
+          "year": 2007,
+          "runtime": 136,
+          "genres": [
+            "Comedy",
+            "Adventure",
+            "Action"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Indra Kumar"
+          ]
+        },
+        "tt7212726": {
+          "imdbId": "tt7212726",
+          "title": "Simmba",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 5.5,
+          "year": 2018,
+          "runtime": 158,
+          "genres": [
+            "Action",
+            "Drama",
+            "Crime"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Rohit Shetty",
+            "Sushma Sunam"
+          ]
+        },
+        "tt2309764": {
+          "imdbId": "tt2309764",
+          "title": "Singham Returns",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 5.7,
+          "year": 2014,
+          "runtime": 142,
+          "genres": [
+            "Action",
+            "Drama",
+            "Crime"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Rohit Shetty"
+          ]
+        },
+        "tt1948150": {
+          "imdbId": "tt1948150",
+          "title": "Singham",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.8,
+          "year": 2011,
+          "runtime": 143,
+          "genres": [
+            "Action",
+            "Drama",
+            "Crime"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Rohit Shetty"
+          ]
+        },
+        "tt1806913": {
+          "imdbId": "tt1806913",
+          "title": "Golmaal Again",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 5,
+          "year": 2017,
+          "runtime": 140,
+          "genres": [
+            "Comedy",
+            "Action",
+            "Horror",
+            "Fantasy"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Rohit Shetty"
+          ]
+        },
+        "tt1562859": {
+          "imdbId": "tt1562859",
+          "title": "Golmaal 3",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 5.7,
+          "year": 2010,
+          "runtime": 155,
+          "genres": [
+            "Comedy",
+            "Action",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Rohit Shetty"
+          ]
+        },
+        "tt0495034": {
+          "imdbId": "tt0495034",
+          "title": "Golmaal: Fun Unlimited",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7.5,
+          "year": 2006,
+          "runtime": 150,
+          "genres": [
+            "Comedy",
+            "Action",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Rohit Shetty"
+          ]
+        },
+        "tt5440700": {
+          "imdbId": "tt5440700",
+          "title": "Theri",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.4,
+          "year": 2016,
+          "runtime": 157,
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Atlee"
+          ]
+        },
+        "tt9260636": {
+          "imdbId": "tt9260636",
+          "title": "Bigil",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 6.7,
+          "year": 2019,
+          "runtime": 179,
+          "genres": [
+            "Action",
+            "Sport",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Atlee"
+          ]
+        },
+        "tt0461936": {
+          "imdbId": "tt0461936",
+          "title": "Don",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7.2,
+          "year": 2006,
+          "runtime": 171,
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Farhan Akhtar"
+          ]
+        },
+        "tt1285241": {
+          "imdbId": "tt1285241",
+          "title": "Don 2",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.1,
+          "year": 2011,
+          "runtime": 148,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Crime"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Farhan Akhtar"
+          ]
+        },
+        "tt6277462": {
+          "imdbId": "tt6277462",
+          "title": "Brahmastra Part One: Shiva",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 5.6,
+          "year": 2022,
+          "runtime": 167,
+          "genres": [
+            "Fantasy",
+            "Adventure",
+            "Action",
+            "Romance"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Ayan Mukerji"
+          ]
+        },
+        "tt11783766": {
+          "imdbId": "tt11783766",
+          "title": "Ram Setu",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 5.3,
+          "year": 2022,
+          "runtime": 140,
+          "genres": [
+            "Adventure",
+            "Action",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Abhishek Sharma"
+          ]
+        },
+        "tt11947158": {
+          "imdbId": "tt11947158",
+          "title": "Ek Villain Returns",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 4.4,
+          "year": 2022,
+          "runtime": 129,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Romance",
+            "Crime",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Mohit Suri"
+          ]
+        },
+        "tt2203308": {
+          "imdbId": "tt2203308",
+          "title": "Aashiqui 2",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 7.1,
+          "year": 2013,
+          "runtime": 132,
+          "genres": [
+            "Musical",
+            "Romance",
+            "Drama",
+            "Music"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Mohit Suri"
+          ]
+        },
+        "tt7529298": {
+          "imdbId": "tt7529298",
+          "title": "Attack",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 6.8,
+          "year": 2022,
+          "runtime": 121,
+          "genres": [
+            "Thriller",
+            "Action",
+            "Sci-Fi"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Lakshya Raj Anand",
+            "Ashutosh Sharma"
+          ]
+        },
+        "tt3175038": {
+          "imdbId": "tt3175038",
+          "title": "The Villain",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 6.6,
+          "year": 2014,
+          "runtime": 129,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Drama",
+            "Crime",
+            "Romance"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Mohit Suri"
+          ]
+        },
+        "tt2372222": {
+          "imdbId": "tt2372222",
+          "title": "Kick",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 5.9,
+          "year": 2014,
+          "runtime": 146,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Sajid Nadiadwala",
+            "Sadaf Khan"
+          ]
+        },
+        "tt6108090": {
+          "imdbId": "tt6108090",
+          "title": "Secret Superstar",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 7.7,
+          "year": 2017,
+          "runtime": 150,
+          "genres": [
+            "Drama",
+            "Music"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Advait Chandan"
+          ]
+        },
+        "tt0432637": {
+          "imdbId": "tt0432637",
+          "title": "Krrish",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 6.5,
+          "year": 2006,
+          "runtime": 154,
+          "genres": [
+            "Sci-Fi",
+            "Action"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Rakesh Roshan"
+          ]
+        },
+        "tt2016894": {
+          "imdbId": "tt2016894",
+          "title": "Ek Tha Tiger",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 5.7,
+          "year": 2012,
+          "runtime": 132,
+          "genres": [
+            "Action",
+            "Romance",
+            "Thriller",
+            "Adventure",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Kabir Khan"
+          ]
+        },
+        "tt2905838": {
+          "imdbId": "tt2905838",
+          "title": "Bang Bang",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 5.7,
+          "year": 2014,
+          "runtime": 153,
+          "genres": [
+            "Musical",
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Thriller",
+            "Romance"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Siddharth Anand"
+          ]
+        },
+        "tt8426926": {
+          "imdbId": "tt8426926",
+          "title": "Shamshera",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 4.7,
+          "year": 2022,
+          "runtime": 178,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Karan Malhotra"
+          ]
+        },
+        "tt6485666": {
+          "imdbId": "tt6485666",
+          "title": "Mersal",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.5,
+          "year": 2017,
+          "runtime": 172,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Crime",
+            "Fantasy"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Atlee"
+          ]
+        },
+        "tt12015102": {
+          "imdbId": "tt12015102",
+          "title": "Vikrant Rona",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.9,
+          "year": 2022,
+          "runtime": 148,
+          "genres": [
+            "Thriller",
+            "Mystery",
+            "Drama",
+            "Action"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Anup Bhandari"
+          ]
+        },
+        "tt11460992": {
+          "imdbId": "tt11460992",
+          "title": "Runway 34",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7,
+          "year": 2022,
+          "runtime": 145,
+          "genres": [
+            "Drama",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Ajay Devgn"
+          ]
+        },
+        "tt13131350": {
+          "imdbId": "tt13131350",
+          "title": "Vikram Vedha",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.1,
+          "year": 2022,
+          "runtime": 160,
+          "genres": [
+            "Drama",
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Gayatri",
+            "Pushkar",
+            "Sirajuddin"
+          ]
+        },
+        "tt6148156": {
+          "imdbId": "tt6148156",
+          "title": "Vikram Vedha",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 8.2,
+          "year": 2017,
+          "runtime": 147,
+          "genres": [
+            "Thriller",
+            "Action",
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Gayatri",
+            "Pushkar"
+          ]
+        },
+        "tt9851854": {
+          "imdbId": "tt9851854",
+          "title": "Major",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 8.1,
+          "year": 2022,
+          "runtime": 150,
+          "genres": [
+            "Action",
+            "Biography",
+            "Drama",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Sashi Kiran Tikka"
+          ]
+        },
+        "tt15145764": {
+          "imdbId": "tt15145764",
+          "title": "Freddy",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 7.3,
+          "year": 2022,
+          "runtime": 124,
+          "genres": [
+            "Thriller",
+            "Drama",
+            "Mystery",
+            "Romance"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Shashanka Ghosh"
+          ]
+        },
+        "tt11102262": {
+          "imdbId": "tt11102262",
+          "title": "Cadaver",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 6.5,
+          "year": 2022,
+          "runtime": 123,
+          "genres": [
+            "Thriller",
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Anoop Panicker"
+          ]
+        },
+        "tt4169250": {
+          "imdbId": "tt4169250",
+          "title": "M.S. Dhoni: The Untold Story",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 8,
+          "year": 2016,
+          "runtime": 184,
+          "genres": [
+            "Biography",
+            "Sport",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Neeraj Pandey"
+          ]
+        },
+        "tt8291224": {
+          "imdbId": "tt8291224",
+          "title": "Uri: The Surgical Strike",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 8.2,
+          "year": 2019,
+          "runtime": 138,
+          "genres": [
+            "Action",
+            "War",
+            "History",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Aditya Dhar"
+          ]
+        },
+        "tt2631186": {
+          "imdbId": "tt2631186",
+          "title": "Baahubali: The Beginning",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 8,
+          "year": 2015,
+          "runtime": 159,
+          "genres": [
+            "Action",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "S.S. Rajamouli"
+          ]
+        },
+        "tt8178634": {
+          "imdbId": "tt8178634",
+          "title": "RRR",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.8,
+          "year": 2022,
+          "runtime": 187,
+          "genres": [
+            "Action",
+            "Drama",
+            "Adventure"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "S.S. Rajamouli"
+          ]
+        },
+        "tt11297214": {
+          "imdbId": "tt11297214",
+          "title": "Mission Extreme",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 6,
+          "year": 2021,
+          "runtime": 100,
+          "genres": [
+            "Action"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Faisal Ahmed",
+            "Sunny Sanwar"
+          ]
+        },
+        "tt15501640": {
+          "imdbId": "tt15501640",
+          "title": "Drishyam 2",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 8.2,
+          "year": 2022,
+          "runtime": 140,
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Abhishek Pathak"
+          ]
+        },
+        "tt4430212": {
+          "imdbId": "tt4430212",
+          "title": "Drishyam",
+          "type": "movie",
+          "userRating": 9,
+          "imdbRating": 8.2,
+          "year": 2015,
+          "runtime": 163,
+          "genres": [
+            "Drama",
+            "Thriller",
+            "Crime",
+            "Mystery"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Nishikant Kamat"
+          ]
+        },
+        "tt5433138": {
+          "imdbId": "tt5433138",
+          "title": "F9: The Fast Saga",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 5.2,
+          "year": 2021,
+          "runtime": 143,
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Justin Lin"
+          ]
+        },
+        "tt7097896": {
+          "imdbId": "tt7097896",
+          "title": "Venom: Let There Be Carnage",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 5.9,
+          "year": 2021,
+          "runtime": 97,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Sci-Fi",
+            "Adventure",
+            "Fantasy",
+            "Horror",
+            "Crime"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Andy Serkis"
+          ]
+        },
+        "tt1270797": {
+          "imdbId": "tt1270797",
+          "title": "Venom",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.6,
+          "year": 2018,
+          "runtime": 112,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Adventure"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Ruben Fleischer"
+          ]
+        },
+        "tt6443346": {
+          "imdbId": "tt6443346",
+          "title": "Black Adam",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.1,
+          "year": 2022,
+          "runtime": 125,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Fantasy",
+            "Adventure"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Jaume Collet-Serra"
+          ]
+        },
+        "tt1440129": {
+          "imdbId": "tt1440129",
+          "title": "Battleship",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 5.8,
+          "year": 2012,
+          "runtime": 131,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Thriller",
+            "Adventure"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Peter Berg"
+          ]
+        },
+        "tt1670345": {
+          "imdbId": "tt1670345",
+          "title": "Now You See Me",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7.2,
+          "year": 2013,
+          "runtime": 115,
+          "genres": [
+            "Thriller",
+            "Crime",
+            "Mystery"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Louis Leterrier"
+          ]
+        },
+        "tt3110958": {
+          "imdbId": "tt3110958",
+          "title": "Now You See Me 2",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.4,
+          "year": 2016,
+          "runtime": 129,
+          "genres": [
+            "Comedy",
+            "Thriller",
+            "Action",
+            "Adventure",
+            "Mystery",
+            "Crime"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Jon M. Chu"
+          ]
+        },
+        "tt6723592": {
+          "imdbId": "tt6723592",
+          "title": "Tenet",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 7.3,
+          "year": 2020,
+          "runtime": 150,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Christopher Nolan"
+          ]
+        },
+        "tt1375666": {
+          "imdbId": "tt1375666",
+          "title": "Inception",
+          "type": "movie",
+          "userRating": 10,
+          "imdbRating": 8.8,
+          "year": 2010,
+          "runtime": 148,
+          "genres": [
+            "Sci-Fi",
+            "Thriller",
+            "Adventure"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Christopher Nolan"
+          ]
+        },
+        "tt0816692": {
+          "imdbId": "tt0816692",
+          "title": "Interstellar",
+          "type": "movie",
+          "userRating": 10,
+          "imdbRating": 8.7,
+          "year": 2014,
+          "runtime": 169,
+          "genres": [
+            "Sci-Fi",
+            "Adventure",
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Christopher Nolan"
+          ]
+        },
+        "tt10189514": {
+          "imdbId": "tt10189514",
+          "title": "Soorarai Pottru",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 8.6,
+          "year": 2020,
+          "runtime": 153,
+          "genres": [
+            "Drama"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Sudha Kongara"
+          ]
+        },
+        "tt9389998": {
+          "imdbId": "tt9389998",
+          "title": "Pushpa: The Rise - Part 1",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.6,
+          "year": 2021,
+          "runtime": 179,
+          "genres": [
+            "Drama",
+            "Thriller",
+            "Crime",
+            "Action"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Sukumar"
+          ]
+        },
+        "tt9537292": {
+          "imdbId": "tt9537292",
+          "title": "Ala Vaikunthapurramuloo",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7.3,
+          "year": 2020,
+          "runtime": 163,
+          "genres": [
+            "Action",
+            "Drama",
+            "Comedy",
+            "Romance"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Trivikram Srinivas"
+          ]
+        },
+        "tt13919802": {
+          "imdbId": "tt13919802",
+          "title": "Anek",
+          "type": "movie",
+          "userRating": 1,
+          "imdbRating": 6.3,
+          "year": 2022,
+          "runtime": 147,
+          "genres": [
+            "Action",
+            "Thriller",
+            "Drama",
+            "Sport"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Anubhav Sinha"
+          ]
+        },
+        "tt26230118": {
+          "imdbId": "tt26230118",
+          "title": "Black War: Mission Exteme 2",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.5,
+          "year": 2023,
+          "runtime": 130,
+          "genres": [
+            "Action"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Faisal Ahmed",
+            "Sunny Sanwar"
+          ]
+        },
+        "tt15509164": {
+          "imdbId": "tt15509164",
+          "title": "Godse",
+          "type": "movie",
+          "userRating": 6,
+          "imdbRating": 5.7,
+          "year": 2022,
+          "runtime": 145,
+          "genres": [
+            "Action",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Gopi Ganesh"
+          ]
+        },
+        "tt15600222": {
+          "imdbId": "tt15600222",
+          "title": "An Action Hero",
+          "type": "movie",
+          "userRating": 7,
+          "imdbRating": 7,
+          "year": 2022,
+          "runtime": 130,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Anirudh Iyer"
+          ]
+        },
+        "tt14279982": {
+          "imdbId": "tt14279982",
+          "title": "HIT: The 2nd Case",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 7.2,
+          "year": 2022,
+          "runtime": 150,
+          "genres": [
+            "Crime",
+            "Thriller",
+            "Drama",
+            "Mystery"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Sailesh Kolanu"
+          ]
+        },
+        "tt13130760": {
+          "imdbId": "tt13130760",
+          "title": "Hit: The First Case",
+          "type": "movie",
+          "userRating": 8,
+          "imdbRating": 6.8,
+          "year": 2022,
+          "runtime": 132,
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "watchDate": "2023-02-03",
+          "directors": [
+            "Sailesh Kolanu"
+          ]
+        }
+      },
+      "profile": {
+        "hasOnboarded": true,
+        "needsRecRefresh": false,
+        "onboardingMethod": "demo",
+        "favoriteGenres": [
+          "Sci-Fi",
+          "Thriller",
+          "Drama",
+          "Mystery",
+          "Crime"
+        ],
+        "favoriteActors": [
+          "Leonardo DiCaprio",
+          "Christian Bale",
+          "Song Kang-ho"
+        ],
+        "favoriteDirectors": [
+          "Christopher Nolan",
+          "David Fincher",
+          "Denis Villeneuve"
+        ],
+        "favoriteLanguages": [
+          "English",
+          "Korean",
+          "German"
+        ],
+        "favoriteCountries": [
+          "United States",
+          "South Korea",
+          "Germany"
+        ],
+        "favoriteThemes": [
+          "Mind-bending",
+          "Neo-noir",
+          "Slow-burn",
+          "Existential"
+        ],
+        "streamingPlatforms": [
+          "Netflix",
+          "Prime Video",
+          "Mubi"
+        ],
+        "createdAt": "2026-06-29T14:03:03.079Z"
+      },
+      "analysis": {
+        "taste_report": {
+          "moviePersonality": "The Neo-Noir Thinker: Your cinematic choices reveal a mind intrigued by layers and complexity. From the dimly lit realms of crime and suspense, you prefer stories that unravel slowly, engaging their audience with existential questions. The higher ratings for films that challenge perceptions and blur the lines between reality and imagination hint at your appreciation for cerebral journeys over mere visual spectacles. Every film is a new puzzle, and you delight in piecing together the darker sides of human nature and destiny.",
+          "seriesPersonality": "The Dramatic Navigator: In the realm of episodic adventures, you shine like a seasoned captain in uncharted waters. Your watch history propels you through gripping dramas and elaborate thrillers, consuming narratives filled with moral ambiguities and character-driven conundrums. You enjoy series that mimic life—not in simplicity, but in its unforeseen drama—enjoying every twist and turn as the characters and plots develop with intricate precision.",
+          "favoriteGenres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "leastFavoriteGenres": [
+            "Romantic Comedy",
+            "Fantasy"
+          ],
+          "favoriteActors": [
+            "Leonardo DiCaprio",
+            "Christian Bale",
+            "Song Kang-ho"
+          ],
+          "favoriteDirectors": [
+            "Christopher Nolan",
+            "David Fincher",
+            "Denis Villeneuve"
+          ],
+          "favoriteWriters": [
+            "Charlie Kaufman",
+            "Aaron Sorkin",
+            "Bong Joon-ho"
+          ],
+          "favoriteCountries": [
+            "United States",
+            "South Korea"
+          ],
+          "favoriteLanguages": [
+            "English",
+            "Korean"
+          ],
+          "favoriteDecades": [
+            "2020s",
+            "2010s"
+          ],
+          "hiddenPatterns": "During the winter months, your inclination towards mind-bending mysteries and noir themes comes to the forefront, perhaps as a cerebral contrast to the cozy season. Conversely, the summer sees you slightly leaning towards lighter narratives that, while still intellectually stimulating, are less overshadowed by gritty realities.",
+          "interestingFacts": [
+            "Despite a lower average rating for action films, the genre remains your most frequently watched.",
+            "You have a penchant for directors who intertwine intellectual artistry with mainstream appeal.",
+            "Your highest-rated decade correlates with a significant rise in international cinema viewership."
+          ],
+          "funStatistics": [
+            "You rate crime films as high as the Special Crime Unit solves cases—almost precisely, and with a success rate of 8.0!",
+            "Despite over 400 movies under your belt, Rohit Shetty remains your surprise 'repeat director binge,' at an average of once every 40 movies watched.",
+            "Your fictional criminals somehow find their redemption in drama, the most criminally acclaimed genre in your view."
+          ],
+          "aiInsights": "Your unique cinematic DNA reveals a profound connection to films and series that challenge, invigorate, and provoke thought. Most viewers might chase after CGI and adrenaline, but your appetite for mind-bending thrills and sobering existential epics makes you more of an intellectual film alchemist. What makes you unique is your ability to remain deeply engaged with both the narrative and its thematic whispers. Continue exploring and you'll uncover new concepts that resonate with the inquisitive thinker within you.",
+          "totalMovies": 402,
+          "totalTV": 73,
+          "totalRatings": 475,
+          "averageRating": 7.6,
+          "ratingDistribution": {
+            "1": 6,
+            "2": 1,
+            "3": 2,
+            "4": 5,
+            "5": 16,
+            "6": 50,
+            "7": 119,
+            "8": 151,
+            "9": 72,
+            "10": 53
+          },
+          "genreCounts": {
+            "Drama": 261,
+            "Thriller": 253,
+            "Action": 294,
+            "Sci-Fi": 95,
+            "Crime": 164,
+            "Comedy": 88,
+            "Adventure": 105,
+            "Fantasy": 44,
+            "Mystery": 61,
+            "Horror": 20,
+            "Biography": 18,
+            "History": 19,
+            "War": 20,
+            "Romance": 57,
+            "Musical": 13,
+            "Animation": 8,
+            "Family": 14,
+            "Sport": 14,
+            "Short": 1,
+            "Music": 5
+          },
+          "genreRatingsSum": {
+            "Drama": 2007,
+            "Thriller": 1933,
+            "Action": 2224,
+            "Sci-Fi": 758,
+            "Crime": 1310,
+            "Comedy": 664,
+            "Adventure": 836,
+            "Fantasy": 351,
+            "Mystery": 485,
+            "Horror": 158,
+            "Biography": 144,
+            "History": 142,
+            "War": 154,
+            "Romance": 420,
+            "Musical": 95,
+            "Animation": 66,
+            "Family": 111,
+            "Sport": 105,
+            "Short": 7,
+            "Music": 34
+          },
+          "decadeCounts": {
+            "2020s": 283,
+            "2010s": 151,
+            "2000s": 34,
+            "1980s": 1,
+            "1990s": 6
+          },
+          "directorCounts": {
+            "Tanim Noor": 2,
+            "Georgi Banks-Davies": 1,
+            "Selvamani Selvaraj": 1,
+            "Mithu Khan": 1,
+            "Sriram Raghavan": 1,
+            "Bart Layton": 1,
+            "Phil Lord": 1,
+            "Christopher Miller": 1,
+            "Aditya Dhar": 3,
+            "Joachim Rønning": 1,
+            "Patrick Hughes": 1,
+            "Chloé Zhao": 1,
+            "Bong Joon Ho": 2,
+            "Sajid Ali": 1,
+            "Edgar Wright": 1,
+            "Larry Yang": 1,
+            "Ruben Fleischer": 2,
+            "Neeraj Ghaywan": 1,
+            "Aanand L. Rai": 1,
+            "Gareth Edwards": 2,
+            "Aniruddha Roy Chowdhury": 1,
+            "Paul Greengrass": 1,
+            "Arun Gopalan": 1,
+            "Akshay Shere": 1,
+            "Subhash Kapoor": 1,
+            "Sanjoy Somadder": 1,
+            "Dominic Arun": 1,
+            "Chinmay Mandlekar": 1,
+            "Harsha": 1,
+            "Lokesh Kanagaraj": 5,
+            "Ayan Mukerji": 2,
+            "Mohit Suri": 4,
+            "James Gunn": 1,
+            "Joseph Kosinski": 2,
+            "Raihan Rafi": 3,
+            "Chad Stahelski": 4,
+            "Len Wiseman": 1,
+            "M Raahim": 1,
+            "Sharaf Ahmed Jibon": 1,
+            "Tarun Mansukhani": 1,
+            "Tejas Prabha Vijay Deoskar": 1,
+            "Stephen Chow": 2,
+            "Farhad Samji": 3,
+            "Tony Scott": 1,
+            "Christopher McQuarrie": 4,
+            "Ridley Scott": 1,
+            "Karthik Subbaraj": 1,
+            "Takashi Yamazaki": 1,
+            "Denis Villeneuve": 2,
+            "Raj Kumar Gupta": 1,
+            "Jake Schreier": 1,
+            "Sailesh Kolanu": 4,
+            "Mehedi Hassan Hridoy": 1,
+            "Shivam Nair": 1,
+            "Karan Singh Tyagi": 1,
+            "Shawn Levy": 1,
+            "Lasse Hallström": 1,
+            "Prithviraj Sukumaran": 2,
+            "Jithu Ashraf": 1,
+            "Julius Onah": 1,
+            "Mahmuda Sultana Rima": 1,
+            "Adrian Lyne": 1,
+            "Vetrimaaran": 2,
+            "Rosshan Andrrews": 2,
+            "Anas Khan": 2,
+            "Akhil Paul": 2,
+            "Abhishek Anil Kapur": 1,
+            "Sandeep Kewlani": 1,
+            "Kangana Ranaut": 1,
+            "Imtiaz Ali": 2,
+            "Rohit Dhawan": 2,
+            "Sonu Sood": 1,
+            "Sirajuddin": 2,
+            "Vivek Sharma": 1,
+            "Shimit Amin": 1,
+            "Aamir Khan": 1,
+            "Brett Ratner": 1,
+            "Siva": 1,
+            "H. Vinoth": 1,
+            "S. Shankar": 4,
+            "Raaj Shaandilyaa": 1,
+            "Hansal Mehta": 1,
+            "Chidambaram": 1,
+            "D.R. Suri": 1,
+            "Kelly Marcel": 1,
+            "Leigh Whannell": 1,
+            "Kalees": 1,
+            "Soojit Dutta": 1,
+            "Dheeraj Sarna": 1,
+            "Prabhu Deva": 2,
+            "K.K. Radhakrishna Kumar": 1,
+            "Anil Ravipudi": 1,
+            "Christian Rivers": 1,
+            "Advait Chandan": 2,
+            "Ravi Udyawar": 1,
+            "Sankalp Reddy": 1,
+            "Rajkumar Periasamy": 1,
+            "Farah Khan": 2,
+            "Sanjay Leela Bhansali": 1,
+            "Rohit Shetty": 10,
+            "Rahul Dholakia": 2,
+            "Martin Prakkat": 1,
+            "Mohammed Nadim Bhati": 2,
+            "Satveer Singh": 1,
+            "Haneef Adeni": 1,
+            "Sukumar": 2,
+            "Rajkumar Hirani": 4,
+            "Dexter Fletcher": 1,
+            "Sandeep Reddy Vanga": 2,
+            "Justin Baldoni": 1,
+            "Lana Wachowski": 1,
+            "Lilly Wachowski": 1,
+            "Arun Matheswaran": 1,
+            "Don Hall": 1,
+            "Chris Williams": 1,
+            "Robert Rodriguez": 1,
+            "James Cameron": 1,
+            "Venky Atluri": 1,
+            "Dinjith Ayyathan": 1,
+            "Koratala Siva": 1,
+            "Brad Bird": 1,
+            "J.J. Abrams": 1,
+            "John Woo": 1,
+            "Brian De Palma": 1,
+            "T.J. Gnanavel": 2,
+            "A.P. Arjun": 1,
+            "Aditya Nimbalkar": 1,
+            "Shoojit Sircar": 1,
+            "Vishal Furia": 1,
+            "Amar Kaushik": 1,
+            "Dhanush": 1,
+            "Venkat Prabhu": 1,
+            "Nelson Dilipkumar": 2,
+            "Mukesh Chhabra": 1,
+            "Shakti Pratap Singh": 1,
+            "Dijo Jose Antony": 1,
+            "Nithilan Saminathan": 1,
+            "R. Nandhakumar": 1,
+            "T. Suresh": 1,
+            "Nag Ashwin": 1,
+            "Kajal Arefin Ome": 1,
+            "Ram Kumar": 1,
+            "Abhilash Joshiy": 1,
+            "C. Prem Kumar": 1,
+            "Maneesh Sharma": 1,
+            "Siddharth Anand": 4,
+            "Prashanth Neel": 3,
+            "Gareth Evans": 1,
+            "Nikkhil Advani": 2,
+            "Kabir Khan": 3,
+            "Gowtam Tinnanuri": 1,
+            "Samjad": 1,
+            "Puri Jagannadh": 1,
+            "A.R. Sreedhar": 1,
+            "Amitabh Reza Chowdhury": 1,
+            "Shihab Shaheen": 1,
+            "Anna Boden": 1,
+            "Ryan Fleck": 1,
+            "Louis Leterrier": 2,
+            "Marc Webb": 2,
+            "Sam Raimi": 4,
+            "Jon Watts": 3,
+            "Joss Whedon": 2,
+            "Joe Johnston": 1,
+            "Anthony Russo": 4,
+            "Joe Russo": 4,
+            "Vicky Zahed": 6,
+            "Mostofa Sarwar Farooki": 1,
+            "David Ayer": 1,
+            "Nikhil Nagesh Bhat": 1,
+            "Tushar Hiranandani": 1,
+            "Alex Garland": 1,
+            "Zoya Akhtar": 2,
+            "Jake Kasdan": 2,
+            "Colin Trevorrow": 1,
+            "J.A. Bayona": 1,
+            "Jordan Vogt-Roberts": 1,
+            "Michael Dougherty": 1,
+            "Adam Wingard": 1,
+            "Neeraj Vora": 1,
+            "Priyadarshan": 1,
+            "Abbas Alibhai Burmawalla": 2,
+            "Mastan Alibhai Burmawalla": 2,
+            "Innasi Pandiyan": 1,
+            "Sanjay Gupta": 1,
+            "Girish A.D.": 1,
+            "Karthik Gattamneni": 1,
+            "Raj Mehta": 1,
+            "Remo D'Souza": 1,
+            "Ahmed Khan": 2,
+            "Sujeeth": 1,
+            "Aditya Suhas Jambhale": 1,
+            "Vishnuvardhan": 1,
+            "Ali Abbas Zafar": 3,
+            "Sagar Ambre": 1,
+            "Pushkar Ojha": 1,
+            "Vikas Bahl": 1,
+            "Amit Joshi": 1,
+            "Aradhana Sah": 1,
+            "Amit Ravindernath Sharma": 1,
+            "Amit Rai": 1,
+            "Trivikram Srinivas": 2,
+            "Sunny Deol": 1,
+            "Dipankar Dipon": 3,
+            "James Mangold": 1,
+            "Shouryuv": 1,
+            "Raja Menon": 1,
+            "Guy Ritchie": 1,
+            "Harish Shankar": 1,
+            "Surender Reddy": 1,
+            "Vamshi Paidipally": 2,
+            "Ratnaa Sinha": 1,
+            "Justin Kurzel": 1,
+            "Meghna Gulzar": 1,
+            "Aditya Datt": 1,
+            "Rakesh Roshan": 3,
+            "Vijay Krishna Acharya": 1,
+            "Ashutosh Gowariker": 1,
+            "Vidhu Vinod Chopra": 1,
+            "Yeon Sang-ho": 1,
+            "Martin Scorsese": 1,
+            "Zack Snyder": 2,
+            "Md Minhaj Miah": 1,
+            "Vamsee": 1,
+            "Ajay Bahl": 1,
+            "Kranthi Madhav": 1,
+            "Christopher Nolan": 8,
+            "Abhishek Sharma": 2,
+            "Todd Phillips": 1,
+            "Bharathan": 1,
+            "Sajid": 1,
+            "Sajid Khan": 2,
+            "John Lasseter": 2,
+            "Joe Ranft": 1,
+            "Bradford Lewis": 1,
+            "Brian Fee": 1,
+            "Atlee": 4,
+            "Taika Waititi": 2,
+            "Alan Taylor": 1,
+            "Kenneth Branagh": 1,
+            "Vignesh Raja": 1,
+            "Mizanur Rahman Aryan": 1,
+            "S Krishna": 1,
+            "Rudresh M. Gowda": 1,
+            "S.S. Rajamouli": 4,
+            "Destin Daniel Cretton": 1,
+            "R Balki": 1,
+            "Ashutosh Sharma": 2,
+            "Hanu Raghavapudi": 1,
+            "Mohana Krishna Indraganti": 1,
+            "Pavel Navageethan": 1,
+            "Garry Bh": 1,
+            "Nissam Basheer": 1,
+            "Nitesh Tiwari": 1,
+            "Vardhan Ketkar": 1,
+            "Midhun Manuel Thomas": 1,
+            "Sam Hargrave": 2,
+            "Tanu Balak": 1,
+            "Ajay Devgn": 2,
+            "Himel Ashraf": 1,
+            "Joaquim Dos Santos": 1,
+            "Kemp Powers": 1,
+            "Justin K. Thompson": 1,
+            "Kiranraj K": 1,
+            "Bob Persichetti": 1,
+            "Peter Ramsey": 1,
+            "Rodney Rothman": 1,
+            "Matthijs van Heijningen Jr.": 1,
+            "Edward Berger": 1,
+            "Joseph Vilsmaier": 1,
+            "Fedor Bondarchuk": 1,
+            "Konstantin Buslov": 1,
+            "Jean-François Richet": 1,
+            "Steven Spielberg": 1,
+            "Oliver Hirschbiegel": 1,
+            "Ajay Singh": 1,
+            "Sudipto Sen": 1,
+            "Vivek Agnihotri": 1,
+            "Rajesh Ganguly": 1,
+            "Thirumala Kishore": 1,
+            "Kunal Deshmukh": 1,
+            "Jon Favreau": 2,
+            "Shane Black": 1,
+            "Scott Derrickson": 1,
+            "A.R. Murugadoss": 1,
+            "Tinu Suresh Desai": 1,
+            "Anees Bazmee": 1,
+            "Mayur K. Barot": 1,
+            "Indra Kumar": 1,
+            "Sushma Sunam": 1,
+            "Farhan Akhtar": 2,
+            "Lakshya Raj Anand": 1,
+            "Sajid Nadiadwala": 1,
+            "Sadaf Khan": 1,
+            "Karan Malhotra": 1,
+            "Anup Bhandari": 1,
+            "Gayatri": 2,
+            "Pushkar": 2,
+            "Sashi Kiran Tikka": 1,
+            "Shashanka Ghosh": 1,
+            "Anoop Panicker": 1,
+            "Neeraj Pandey": 1,
+            "Faisal Ahmed": 2,
+            "Sunny Sanwar": 2,
+            "Abhishek Pathak": 1,
+            "Nishikant Kamat": 1,
+            "Justin Lin": 1,
+            "Andy Serkis": 1,
+            "Jaume Collet-Serra": 1,
+            "Peter Berg": 1,
+            "Jon M. Chu": 1,
+            "Sudha Kongara": 1,
+            "Anubhav Sinha": 1,
+            "Gopi Ganesh": 1,
+            "Anirudh Iyer": 1
+          },
+          "activityByYear": {
+            "2023": 200,
+            "2024": 157,
+            "2025": 94,
+            "2026": 24
+          },
+          "generatedAt": "2026-06-29T14:05:39.185Z"
+        }
+      },
+      "recommendations_cache": {
+        "collections": {
+          "collections": [
+            {
+              "name": "Mind-Bending Masterpieces",
+              "description": "Curated because you appreciate complex narrative structures and deep writing.",
+              "items": [
+                {
+                  "id": 27205,
+                  "title": "Inception",
+                  "type": "movie",
+                  "poster_path": "/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg",
+                  "backdrop_path": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+                  "vote_average": 8.372
+                },
+                {
+                  "id": 220289,
+                  "title": "Coherence",
+                  "type": "movie",
+                  "poster_path": "/ezUtb9m5DeLwL2gxi4gktzNCvQv.jpg",
+                  "backdrop_path": "/cvGE73s935bXEAVt2W0zADPPegG.jpg",
+                  "vote_average": 7.217
+                },
+                {
+                  "id": 157336,
+                  "title": "Interstellar",
+                  "type": "movie",
+                  "poster_path": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+                  "backdrop_path": "/2ssWTSVklAEc98frZUQhgtGHx7s.jpg",
+                  "vote_average": 8.479
+                },
+                {
+                  "id": 62560,
+                  "title": "Mr. Robot",
+                  "type": "tv",
+                  "poster_path": "/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
+                  "backdrop_path": "/4ceSkV7cmCon4exXaZwuhW1VdE0.jpg",
+                  "vote_average": 8.267
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2026-07-01T05:09:05.772Z"
+        },
+        "latest": {
+          "recommendations": [
+            {
+              "id": 1339713,
+              "title": "Obsession",
+              "type": "movie",
+              "reason": "Recommended based on your favorite genres and general cinematic themes.",
+              "poster_path": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+              "backdrop_path": "/u5BkYDM5gfK4wINfoIFMAcEUKhx.jpg",
+              "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+              "release_date": "2026-05-13",
+              "vote_average": 7.9,
+              "genres": [
+                "Horror",
+                "Thriller"
+              ]
+            },
+            {
+              "id": 1081003,
+              "title": "Supergirl",
+              "type": "movie",
+              "reason": "Recommended based on your favorite genres and general cinematic themes.",
+              "poster_path": "/niSvU02l2BONH9ivubV6K1a5QiK.jpg",
+              "backdrop_path": "/hBwCiqcaXtxmhv5xZ0H6Uhd2L1E.jpg",
+              "overview": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice.",
+              "release_date": "2026-06-24",
+              "vote_average": 6.174,
+              "genres": [
+                "Action",
+                "Adventure",
+                "Science Fiction"
+              ]
+            },
+            {
+              "id": 1301421,
+              "title": "The Sheep Detectives",
+              "type": "movie",
+              "reason": "Recommended based on your favorite genres and general cinematic themes.",
+              "poster_path": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+              "backdrop_path": "/t6O6XWelu27BD0OmIDCCufZZT6d.jpg",
+              "overview": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers.",
+              "release_date": "2026-04-30",
+              "vote_average": 7.8,
+              "genres": [
+                "Comedy",
+                "Mystery",
+                "Family"
+              ]
+            },
+            {
+              "id": 1315772,
+              "title": "Minions & Monsters",
+              "type": "movie",
+              "reason": "Recommended based on your favorite genres and general cinematic themes.",
+              "poster_path": "/nz7i42yhLIJ4ve9JKgM6NthoLHO.jpg",
+              "backdrop_path": "/xMoXsOgF0hBP7iVj7ZPIrFtTeL3.jpg",
+              "overview": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+              "release_date": "2026-06-24",
+              "vote_average": 6.868,
+              "genres": [
+                "Adventure",
+                "Animation",
+                "Comedy",
+                "Family",
+                "Fantasy"
+              ]
+            },
+            {
+              "id": 94997,
+              "title": "House of the Dragon",
+              "type": "tv",
+              "reason": "Recommended based on your favorite genres and general cinematic themes.",
+              "poster_path": "/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
+              "backdrop_path": "/h37hqVLmCW00ImewLAHT1DadOky.jpg",
+              "overview": "The Targaryen dynasty is at the absolute apex of its power, with more than 15 dragons under their yoke. Most empires crumble from such heights. In the case of the Targaryens, their slow fall begins when King Viserys breaks with a century of tradition by naming his daughter Rhaenyra heir to the Iron Throne. But when Viserys later fathers a son, the court is shocked when Rhaenyra retains her status as his heir, and seeds of division sow friction across the realm.",
+              "release_date": "2022-08-21",
+              "vote_average": 8.352,
+              "genres": [
+                "Sci-Fi & Fantasy",
+                "Drama",
+                "Action & Adventure"
+              ]
+            },
+            {
+              "id": 1083381,
+              "title": "Backrooms",
+              "type": "movie",
+              "reason": "Recommended based on your favorite genres and general cinematic themes.",
+              "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+              "backdrop_path": "/oUozq2XHWifwAVOoS1qHU0qfXqM.jpg",
+              "overview": "A strange doorway appears in the basement of a furniture showroom.",
+              "release_date": "2026-05-27",
+              "vote_average": 6.859,
+              "genres": [
+                "Horror",
+                "Mystery",
+                "Science Fiction"
+              ]
+            }
+          ],
+          "generatedAt": "2026-07-01T05:09:05.243Z"
+        }
+      }
+    }
+  }
+}

@@ -1,26 +1,253 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #050507;
+  --foreground: #f3f4f6;
+  --card: rgba(12, 12, 17, 0.85);
+  --card-border: rgba(255, 255, 255, 0.06);
+  --primary-glow: linear-gradient(135deg, #e50914 0%, #b20710 100%);
+  --accent-gold: #fbbf24;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-card: var(--card);
+  --color-card-border: var(--card-border);
+  --color-gold: var(--accent-gold);
+  
+  --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-serif), Georgia, serif;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
 }
+
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07070a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f1f2e;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #10b981;
+}
+
+/* Custom Glassmorphism Classes */
+.glass-panel {
+  background: rgba(13, 13, 17, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glass-panel-hover:hover {
+  background: rgba(20, 20, 28, 0.85);
+  border-color: rgba(16, 185, 129, 0.2);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Glowing buttons */
+.btn-glow {
+  background: var(--primary-glow);
+  box-shadow: 0 4px 20px rgba(16, 185, 129, 0.25);
+  transition: all 0.3s ease;
+}
+.btn-glow:hover {
+  box-shadow: 0 4px 30px rgba(6, 182, 212, 0.5);
+  transform: scale(1.02);
+}
+
+/* Neon Text Gradient */
+.text-glow {
+  background: var(--primary-glow);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Pulse Glow Effect for Compat scores */
+.compat-glow-green {
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.3);
+  animation: pulse-glow-green 2s infinite alternate;
+}
+
+@keyframes pulse-glow-green {
+  0% {
+    box-shadow: 0 0 5px rgba(16, 185, 129, 0.2);
+  }
+  100% {
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.6);
+  }
+}
+
+.compat-glow-amber {
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.3);
+  animation: pulse-glow-amber 2s infinite alternate;
+}
+
+@keyframes pulse-glow-amber {
+  0% {
+    box-shadow: 0 0 5px rgba(245, 158, 11, 0.2);
+  }
+  100% {
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.6);
+  }
+}
+
+/* Shiny film overlay */
+.grain-overlay {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.15) 1px, transparent 0);
+  background-size: 24px 24px;
+  opacity: 0.03;
+  pointer-events: none;
+}
+
+/* Premium banner overlay */
+.banner-overlay {
+  background: linear-gradient(180deg, rgba(5, 5, 7, 0) 0%, rgba(5, 5, 7, 0.4) 40%, rgba(5, 5, 7, 0.8) 75%, #050507 100%);
+}
+
+/* Horizontal Carousels */
+.carousel-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 1.25rem;
+  padding-bottom: 1.25rem;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(229, 9, 20, 0.4) transparent;
+}
+.carousel-container::-webkit-scrollbar {
+  height: 6px;
+}
+.carousel-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+.carousel-container::-webkit-scrollbar-thumb {
+  background: rgba(229, 9, 20, 0.2);
+  border-radius: 9999px;
+}
+.carousel-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(229, 9, 20, 0.5);
+}
+
+.text-shadow-lg {
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.8), 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Premium DNA Double Helix Keyframe Animations */
+@keyframes dna-rotate-1 {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.9;
+    z-index: 10;
+  }
+  50% {
+    transform: translateY(30px) scale(0.7);
+    opacity: 0.3;
+    z-index: 0;
+  }
+}
+
+@keyframes dna-rotate-2 {
+  0%, 100% {
+    transform: translateY(30px) scale(0.7);
+    opacity: 0.3;
+    z-index: 0;
+  }
+  50% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.9;
+    z-index: 10;
+  }
+}
+
+.dna-dot-1 {
+  animation: dna-rotate-1 2s infinite ease-in-out;
+}
+
+.dna-dot-2 {
+  animation: dna-rotate-2 2s infinite ease-in-out;
+}
+
+/* Circular Gauge Animation */
+@keyframes gauge-fill {
+  from {
+    stroke-dashoffset: 283;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-gauge {
+  stroke-dasharray: 283;
+  stroke-dashoffset: 283;
+  animation: gauge-fill 1.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Movie Poster Parallax Nebula Grid */
+.nebula-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5rem;
+  opacity: 0.08;
+  filter: grayscale(1) contrast(1.2);
+  transform: rotate(-12deg) scale(1.15) translateY(-5%);
+  pointer-events: none;
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.text-glow-rose {
+  text-shadow: 0 0 10px rgba(244, 63, 94, 0.4), 0 0 20px rgba(244, 63, 94, 0.2);
+}
+
+.text-glow-cyan {
+  text-shadow: 0 0 10px rgba(6, 182, 212, 0.4), 0 0 20px rgba(6, 182, 212, 0.2);
+}
+
+.border-glow-red {
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.15);
+  border-color: rgba(229, 9, 20, 0.35);
+}
+
+.animate-spin-reverse {
+  animation: spin 3s linear infinite reverse;
+}
+
+.typing-cursor::after {
+  content: "|";
+  animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
